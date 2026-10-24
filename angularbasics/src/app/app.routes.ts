@@ -6,6 +6,7 @@ import { DirectivesComponent } from './components/directives/directives.componen
 import { InputandoutputComponent } from './components/inputandoutput/inputandoutput.component';
 import { LifecycleComponent } from './components/lifecycle/lifecycle.component';
 import { ServiceComponent } from './components/service/service.component';
+import { ProductApiComponent } from './components/product-api/product-api.component';
 
 export const routes: Routes = [
     {
@@ -35,5 +36,9 @@ export const routes: Routes = [
     {
         path:'service',
         component:ServiceComponent
+    },
+    {
+        path:'product-api',
+        component:ProductApiComponent
     }
 ];
