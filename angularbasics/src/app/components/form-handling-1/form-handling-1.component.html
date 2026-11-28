@@ -1,0 +1,46 @@
+
+
+<form action="" class="m-5 border border-dark p-5 container" (ngSubmit)="onSubmit(form)" #form="ngForm">
+
+
+    <label for="">Enter name</label>
+    <input type="text" class="mb-3" name="username" #username="ngModel" ngModel required minlength="2">
+    <div *ngIf="username.invalid && (username.touched || username.dirty)">
+        <small class="text-danger" *ngIf="username?.errors?.['required']">
+            Username is required
+        </small>
+         <small class="text-danger"  *ngIf="username?.errors?.['minlength']">
+            Minimum 2 characters are required
+        </small>
+    </div>
+    <br>
+
+
+    <label for="">Enter email</label>
+    <input type="email" name="email"  #email="ngModel" ngModel required email>
+     <div>
+        <small class="text-danger">Error</small>
+    </div>
+    <br>
+
+
+    <label for="">Enter age</label>
+    <input type="number" name="age" #age="ngModel" ngModel required min="14" max="100">
+     <div *ngIf="age.invalid && (age.touched || age.dirty)">
+        <small class="text-danger" *ngIf="age?.errors?.['required']">
+            age is required
+        </small>
+         <small class="text-danger"  *ngIf="age?.errors?.['min']">
+            Minimum 14 age is required
+        </small>
+
+         <small class="text-danger"  *ngIf="age?.errors?.['max']">
+          Maximum age limit is 100
+        </small>
+    </div>
+    <br>
+
+
+    <input type="submit">
+
+</form>

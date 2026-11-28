@@ -6,9 +6,11 @@
     <div class="card">
       <img src={{p.image}} class="card-img-top" alt="...">
       <div class="card-body">
-        <h5 class="card-title">{{p.title}}</h5>
+        <h5 class="card-title">{{p.title}} {{p.id}}</h5>
         <p class="card-text">rate :  {{p.rating.rate}}   Count : {{p.rating.count}}</p>
+          <p class="card-text">{{p.category}}</p>
       </div>
+      <a  class="btn btn-primary" [routerLink]="[`/product-detail/${p.id}`]">View details</a>
     </div>
   </div>
 

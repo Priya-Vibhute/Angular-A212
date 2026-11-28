@@ -23,6 +23,11 @@ export class ProductService {
   {
       return this.httpClient.get<Product[]>("https://fakestoreapi.com/products")
   }
+
+  getProductById(id:number)
+  {
+     return this.httpClient.get<Product>(`https://fakestoreapi.com/products/${id}`)
+  }
   
 
 }

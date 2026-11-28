@@ -1,3 +1,7 @@
 
 <app-navbar></app-navbar>
+<div class="container bg-warning bg-warning border border-dark m-3">
+    <h4>{{isLoggedIn() ? "You are logged in":"You are logged out"}}</h4>
+    <button class="btn btn-danger" (click)="toggleLogin()">Login</button>
+</div>
 <router-outlet></router-outlet>
